@@ -8,7 +8,23 @@ En una versión ficticia de Japón en el periodo Edo juntamente con una serie de
 
 ## Personajes
 
-### 無限 Mugen
+[無限 Mugen](Mugen)
 
-![無限 Mugen](https://wallpaperaccess.com/full/1.jpg)  
+![](https://wallpaperaccess.com/full/1.jpg)  
 
+### ジン Jin
+
+![](https://wallpaperaccess.com/full/28234.jpg)  
+
+### フー Fū
+
+![](http://getwallpapers.com/wallpaper/full/e/3/b/430845.jpg) 
+
+## Personajes
+ 
+
+| Capitulo       | Titulo          
+| ------------- |:-------------:| 
+| col 3 is      | right-aligned | 
+| col 2 is      | centered      |  
+| zebra stripes | are neat      |   

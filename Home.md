@@ -8,7 +8,7 @@ En una versión ficticia de Japón en el periodo Edo juntamente con una serie de
 
 ## Personajes
 
-### Mugen
+### 無限 Mugen
 
-![Información](https://wallpaperaccess.com/full/1.jpg)  
+![無限 Mugen](https://wallpaperaccess.com/full/1.jpg)  
 

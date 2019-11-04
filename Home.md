@@ -20,10 +20,11 @@ En una versión ficticia de Japón en el periodo Edo juntamente con una serie de
 
 ![](http://getwallpapers.com/wallpaper/full/e/3/b/430845.jpg) 
 
-## Personajes
- 
+## Anime
 
-| Capitulo       | Titulo          
+Samurai Champloo debutó en Japón desde el 20 de mayo de 2004 hasta el 25 de marzo de 2005, para concebirse como una serie de 26 episodios.6​ Fue emitida en televisión abierta por Fuji Television y en televisión satelital por el canal Animax no sólo en Japón sino en varias regiones del continente asiático. 
+
+| Titulo     | Titulo          
 | ------------- |:-------------:| 
 | col 3 is      | right-aligned | 
 | col 2 is      | centered      |  

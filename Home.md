@@ -7,8 +7,8 @@ Samurai Champloo es una serie de anime desarrollada por los estudios Manglobe. C
 En una versión ficticia de Japón en el periodo Edo juntamente con una serie de anacronismos ( en su mayor parte de hip-hop) se desarolla la historia de Mugen, un imprudente, libertino y vagabundo espadachín; Jin, un tranquilo y estoico ronin y Fuu, una valiente jovencita que emprenderán la búsqueda a través de Japón para encontrar a un "samurai que huele a girasoles".
 
 ## Personajes
---
 
 ### Mugen
 
-|(https://wallpaperaccess.com/full/1.jpg)   | (https://wallpaperaccess.com/full/1.jpg)   |
+![Información](https://wallpaperaccess.com/full/1.jpg)  
+

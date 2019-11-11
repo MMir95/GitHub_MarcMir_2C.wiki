@@ -30,4 +30,22 @@ Samurai Champloo debutó en Japón desde el 20 de mayo de 2004 hasta el 25 de ma
 | -------------                          |:-------------:| 
 | «Temperamentos Tempestuosos» «Shippū Dotō» (疾風怒涛)   | 20 de mayo de 2004 | 
 | «El escándalo» «Hyakkiyakō» (百鬼夜行)      | 3 de junio de 2004     |  
-| zebra stripes | are neat      |   
+| «Telepatía (Parte 1)» «Ishindenshin sono ichi» (以心伝心 其之壱) |    10 de junio de 2004      |   
+| 		«Ignorarlo todo»«Bajitōfū» (馬耳東風) |    24 de junio de 2004    |   
+| 		«El extranjero pelirrojo» «Akage Ijin» (赤毛異人) |    1 de julio de 2004     |   
+| 		«Acorralado» «Shimensoka» (四面楚歌)|   8 de julio de 2004   |   
+| 		«Creerse superior» «Yuigadokuson» (唯我独尊) |    15 de julio de 2004     |   
+| 	«Fantasmas Incontables» «Chimimōryō» (魑魅魍魎) |    22 de julio de 2004    |   
+| 		«Sistema envenenado» «Idoku Seidoku» (以毒制毒) |    29 de julio de 2004   |   
+| 	«Ángeles caídos» «Daraku Tenshi» (堕落天使)|    5 de agosto de 2004    |  
+| 	«Aprende del pasado» «Onkochishin» (温故知新)|    12 de agosto de 2004    |   
+| 	«Ángeles caídos» «Daraku Tenshi» (堕落天使)|    5 de agosto de 2004    |   
+| 	«El curso de la noche oscura (parte 1)» «Anya Kōro sono ichi» (暗夜行路 其之壱)|   26 de agosto de 2004    |   
+| 	«El curso de la noche oscura (parte 2)» «Anya Kōro sono ni» (暗夜行路 其之弐)|    2 de septiembre de 2004   |   
+| 	«Falso botín» «nise no senrihin» (偽の戦利品)|    9 de septiembre de 2004    |   
+| 	«Sin pena ni gloria (Parte 1)» «Suiseimushi sono ichi» (酔生夢死 其之壱)|    16 de septiembre de 2004   |   
+| 	«Ángeles caídos» «Daraku Tenshi» (堕落天使)|    5 de agosto de 2004    |   
+| 	«Ángeles caídos» «Daraku Tenshi» (堕落天使)|    5 de agosto de 2004    |   
+| 	«Ángeles caídos» «Daraku Tenshi» (堕落天使)|    5 de agosto de 2004    |   
+| 	«Ángeles caídos» «Daraku Tenshi» (堕落天使)|    5 de agosto de 2004    |   
+| 	«Ángeles caídos» «Daraku Tenshi» (堕落天使)|    5 de agosto de 2004    |    

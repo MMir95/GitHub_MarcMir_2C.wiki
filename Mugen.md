@@ -1,4 +1,4 @@
-##Mugen (無限 Mugen)
+(無限 Mugen)
 
 ![](https://images-na.ssl-images-amazon.com/images/I/716FbamP8IL._SL1001_.jpg)
 

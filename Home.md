@@ -12,11 +12,11 @@ En una versión ficticia de Japón en el periodo Edo juntamente con una serie de
 
 ![](https://wallpaperaccess.com/full/1.jpg)  
 
-### ジン Jin
+[ジン Jin](Jin)
 
 ![](https://wallpaperaccess.com/full/28234.jpg)  
 
-### フー Fū
+[フー Fū](Fuu)
 
 ![](http://getwallpapers.com/wallpaper/full/e/3/b/430845.jpg) 
 

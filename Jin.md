@@ -1,0 +1,5 @@
+![](https://http2.mlstatic.com/espada-samurai-champloo-jin-anime-katana-samurai-D_NQ_NP_855211-MLM20514442054_122015-F.webp)
+
+##Seiyū: Ginpei Sato
+
+Tiene 20 años. Es un samurái muy reservado y disciplinado. Tras un incidente con el jefe de la ciudad llega a la casa del té donde trabaja Fuu y se enfrenta a Mugen. Durante su travesía es perseguido por ex alumnos de su dōjō quienes lo acusan de haber asesinado a su maestro. Tiene un estilo más tradicional, pero esto no es una debilidad, ya que sus habilidades son asombrosas. Posee destreza para realizar movimientos con exactitud milimétrica a una velocidad invisible. No pelea por nadie más que por sí mismo pero aprecia la bondad y el honor. Jin considera el manejo de la espada un arte en la que basa sus estudios, por lo que no evita cruzar espadas contra nadie como prueba.

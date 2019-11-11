@@ -44,8 +44,12 @@ Samurai Champloo debutó en Japón desde el 20 de mayo de 2004 hasta el 25 de ma
 | 	«El curso de la noche oscura (parte 2)» «Anya Kōro sono ni» (暗夜行路 其之弐)|    2 de septiembre de 2004   |   
 | 	«Falso botín» «nise no senrihin» (偽の戦利品)|    9 de septiembre de 2004    |   
 | 	«Sin pena ni gloria (Parte 1)» «Suiseimushi sono ichi» (酔生夢死 其之壱)|    16 de septiembre de 2004   |   
-| 	«Ángeles caídos» «Daraku Tenshi» (堕落天使)|    5 de agosto de 2004    |   
-| 	«Ángeles caídos» «Daraku Tenshi» (堕落天使)|    5 de agosto de 2004    |   
-| 	«Ángeles caídos» «Daraku Tenshi» (堕落天使)|    5 de agosto de 2004    |   
-| 	«Ángeles caídos» «Daraku Tenshi» (堕落天使)|    5 de agosto de 2004    |   
-| 	«Ángeles caídos» «Daraku Tenshi» (堕落天使)|    5 de agosto de 2004    |    
+| 	«Sin pena ni gloria (Parte 2)» «Suiseimushi sono ni» (酔生夢死 其之弐)|    23 de septiembre de 2004   |   
+| 	«Armonía entre letras y armas» «Bunburyōdō» (文武両道)|    22 de enero de 2005  |   
+| 	«Recoges lo que siembras» «Ingaōhō» (因果応報)|   29 de enero de 2005   |   
+| 	«La elegía, Primer sueño» «Hikakōgai hito yume» (悲歌慷慨 ひと夢)|    5 de febrero de 2005    |   
+| 	«Tremendamente enfadado» «Dohatsushōten» (怒髪衝天)|    19 de febrero de 2005   |    
+| 	«El alma de la pelota» «Ichikyū Jikkon» (一球入魂)|    26 de febrero de 2005    |  
+| 	«Todo fluye, nada permanece (Parte 1)» «Seishi Ruten sono ichi» (生死流転 其之壱)|    5 de marzo de 2005    |  
+| 		«Todo fluye, nada permanece (Parte 2)» «Seishi Ruten sono ni» (生死流転 其之弐)|    12 de marzo de 2005    |  
+| 	«Todo fluye, nada permanece (Parte 3)» «Seishi Ruten sono san» (生死流転 其之参)|    19 de marzo de 2005    |  
